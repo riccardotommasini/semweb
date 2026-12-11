@@ -1,14 +1,6 @@
-# SPARQL + RDFLib
+# SPARQL + RDFLib — Semantic Web practice
 
-Ten notebooks in English and French. Practice has three editions:
-**Student** (lessons and exercises without inline solutions), **Self-paced**
-(the guided notebook with collapsible solutions), and **Solved** (completed
-exercises). Wikidata homework has separate student and solved editions.
-
-Dix notebooks en français et en anglais. Le TD propose trois versions :
-**Étudiant** (leçons et exercices sans corrigés intégrés), **En autonomie /
-Self-paced** (le notebook guidé avec corrigés repliables) et **Corrigé**
-(exercices complétés). Le devoir Wikidata dispose de versions étudiant et corrigée.
+Notebooks in English and French (Dix notebooks en français et en anglais).
 
 | Practice / TD | Student / Étudiant | Self-paced / En autonomie | Solved / Corrigé |
 |---|---|---|---|
@@ -20,25 +12,24 @@ Self-paced** (le notebook guidé avec corrigés repliables) et **Corrigé**
 | English | [Student](notebooks/Homework_Wikidata_EN.ipynb) | [Solved](notebooks/Homework_Wikidata_EN_Solved.ipynb) |
 | Français | [Étudiant](notebooks/Homework_Wikidata_FR.ipynb) | [Corrigé](notebooks/Homework_Wikidata_FR_Solved.ipynb) |
 
-Keep the whole repository together: RDF data and graph images are loaded from
-files. Student notebooks have no saved outputs. Teaching examples and exercise
-prompts remain intact. Graph solutions appear in the self-paced and solved editions.
+Read-only HTML versions are in `previews/`.
 
-Conservez tout le dépôt : les données RDF et les images sont chargées depuis des
-fichiers. Les notebooks étudiants ne contiennent aucun résultat enregistré ; les
-exemples pédagogiques et les consignes sont conservés.
+## Run it
 
-- [English guide and notebook links](README_EN.md)
-- [Guide français et liens vers les notebooks](README_FR.md)
-- [Validation / Vérifications](VALIDATION.md)
+- **Easiest: GitHub Codespaces** — see [CODESPACES.md](CODESPACES.md) (EN/FR).
+- **Locally** (Python 3.11+), keeping the whole repository together:
 
-## Read-only previews / Aperçus en lecture seule
+```bash
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m pip install -r requirements.txt
+python -m jupyter lab
+```
 
-| | English | Français |
-|---|---|---|
-| Practice / Pratique | [Student](previews/Practice_EN.html) · [Self-paced](previews/Practice_EN_SelfPaced.html) · [Solved](previews/Practice_EN_Solved.html) | [Étudiant](previews/Practice_FR.html) · [En autonomie](previews/Practice_FR_SelfPaced.html) · [Corrigé](previews/Practice_FR_Solved.html) |
-| Wikidata homework / Devoir Wikidata | [Student](previews/Homework_Wikidata_EN.html) · [Solved](previews/Homework_Wikidata_EN_Solved.html) | [Étudiant](previews/Homework_Wikidata_FR.html) · [Corrigé](previews/Homework_Wikidata_FR_Solved.html) |
+Run cells from the top. Local practice and blank-node exercises work offline;
+DBpedia needs `RUN_DBPEDIA = True` (section 2) and a working public endpoint.
+The Wikidata homework uses the bundled snapshot in `sample_data/` by default
+(`MODE = 'live'` queries Wikidata directly; data is CC0).
 
-After editing the self-paced notebooks, regenerate the student practice copies
-with `python scripts/build_student_notebooks.py`. This replaces the generated
-student files; preserve submitted student work separately.
+Maintainers: after editing the self-paced notebooks, regenerate the student copies with
+`python scripts/build_student_notebooks.py`.
