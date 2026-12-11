@@ -1,0 +1,4 @@
+# Preserve the supplied source file's original CRLF bytes.
+sample_data/students.n3 -text whitespace=cr-at-eol
+# Keep RDFLib's generated Turtle serialization, including its final blank line.
+sample_data/wikidata_cities_2026-12-11.ttl whitespace=-blank-at-eof

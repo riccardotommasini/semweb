@@ -1,0 +1,19 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.35", nodesep="0.40", ranksep="1.0", fontname="Arial", fontsize=18, label="A. Names and partners / Noms et binômes", labelloc=t];
+node [shape=ellipse, style=filled, fillcolor="#e9f2ff", color="#276097", fontname="Arial", fontsize=14, margin="0.14,0.10"];
+edge [color="#47637c", fontcolor="#2d4356", fontname="Arial", fontsize=11, arrowsize=0.8];
+n0 [label="\"Alice\"", shape=box, fillcolor="#fff0c7"];
+n1 [label="\"Basile\"", shape=box, fillcolor="#fff0c7"];
+n2 [label="\"Charlotte\"", shape=box, fillcolor="#fff0c7"];
+n3 [label="\"Damien\"", shape=box, fillcolor="#fff0c7"];
+n4 [label="etu:1234567"];
+n5 [label="etu:2345678"];
+n6 [label="etu:3456789"];
+n7 [label="etu:4567890"];
+n4 -> n0 [label="foaf:name"];
+n5 -> n6 [label="insa:binome"];
+n5 -> n1 [label="foaf:name"];
+n6 -> n2 [label="foaf:name"];
+n7 -> n4 [label="insa:binome"];
+n7 -> n3 [label="foaf:name"];
+}

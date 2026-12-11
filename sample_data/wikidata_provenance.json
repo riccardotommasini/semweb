@@ -1,0 +1,61 @@
+{
+  "description": "Real limited Wikidata extract for six cities. Population statement subgraph restricted to dated statements from 1800 onward. Includes direct values, country labels and complete reachable P131 closure from Lyon at collection time.",
+  "license": "CC0",
+  "triples": 691,
+  "retrievals": [
+    {
+      "query_file": "queries/snapshot_city_values.rq",
+      "rows": 36,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_country_labels.rq",
+      "rows": 10,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_modern_pop_links.rq",
+      "rows": 159,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_modern_pop_values.rq",
+      "rows": 477,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_admin_level_1.rq",
+      "rows": 3,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_admin_level_2.rq",
+      "rows": 3,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_admin_level_3.rq",
+      "rows": 3,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_admin_level_4.rq",
+      "rows": 3,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    },
+    {
+      "query_file": "queries/snapshot_admin_level_5.rq",
+      "rows": 2,
+      "retrieved_on": "2026-12-11",
+      "endpoint": "https://query.wikidata.org/sparql"
+    }
+  ]
+}

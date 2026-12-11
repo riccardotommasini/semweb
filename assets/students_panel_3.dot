@@ -1,0 +1,26 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", pad="0.35", nodesep="0.40", ranksep="1.0", fontname="Arial", fontsize=18, label="C. Programmes and department / Formations et département", labelloc=t];
+node [shape=ellipse, style=filled, fillcolor="#e9f2ff", color="#276097", fontname="Arial", fontsize=14, margin="0.14,0.10"];
+edge [color="#47637c", fontcolor="#2d4356", fontname="Arial", fontsize=11, arrowsize=0.8];
+n0 [label="form:3if"];
+n1 [label="form:4if"];
+n2 [label="form:5if"];
+n3 [label="insa:informatique"];
+n4 [label="ue:alia"];
+n5 [label="ue:datamining"];
+n6 [label="ue:qual"];
+n7 [label="ue:se"];
+n8 [label="foaf:organization"];
+n0 -> n3 [label="insa:departement"];
+n1 -> n3 [label="insa:departement"];
+n2 -> n3 [label="insa:departement"];
+n3 -> n8 [label="rdf:type"];
+n4 -> n3 [label="insa:departement"];
+n4 -> n1 [label="insa:formation"];
+n5 -> n3 [label="insa:departement"];
+n5 -> n1 [label="insa:formation"];
+n6 -> n3 [label="insa:departement"];
+n6 -> n1 [label="insa:formation"];
+n7 -> n3 [label="insa:departement"];
+n7 -> n1 [label="insa:formation"];
+}

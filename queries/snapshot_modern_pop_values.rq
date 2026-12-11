@@ -1,0 +1,9 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?city { wd:Q90 wd:Q456 wd:Q84 wd:Q64 wd:Q220 wd:Q2807 } ?city p:P1082 ?s . ?s pq:P585 ?date FILTER(?date >= "1800-01-01T00:00:00Z"^^xsd:dateTime) VALUES ?p {ps:P1082 pq:P585 wikibase:rank} ?s ?p ?o } LIMIT 20000

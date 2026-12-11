@@ -1,0 +1,18 @@
+{
+  "source": "students.n3",
+  "triples": 28,
+  "panels": [
+    {
+      "title": "A. Names and partners / Noms et bin\u00f4mes",
+      "triple_count": 6
+    },
+    {
+      "title": "B. Course enrolment / Inscriptions aux UE",
+      "triple_count": 10
+    },
+    {
+      "title": "C. Programmes and department / Formations et d\u00e9partement",
+      "triple_count": 12
+    }
+  ]
+}

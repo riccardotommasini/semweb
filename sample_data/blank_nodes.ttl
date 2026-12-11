@@ -1,0 +1,9 @@
+# Additional teaching graph: two anonymous address nodes.
+# This file is separate from the unchanged students.n3 dataset.
+@prefix ex: <https://example.org/> .
+
+ex:alice ex:name "Alice" ;
+         ex:address [ ex:street "12 rue des Sciences" ; ex:city "Lyon" ] .
+
+ex:basile ex:name "Basile" ;
+          ex:address [ ex:street "8 rue des Fleurs" ; ex:city "Lyon" ] .

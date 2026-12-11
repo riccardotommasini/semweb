@@ -1,0 +1,9 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?s { <http://www.wikidata.org/entity/Q16665897> } VALUES ?p {wdt:P131 rdfs:label} ?s ?p ?o FILTER(?p != rdfs:label || LANG(?o) IN ("en","fr")) } LIMIT 20000

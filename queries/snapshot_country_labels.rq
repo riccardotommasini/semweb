@@ -1,0 +1,9 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?s ?p ?o WHERE { VALUES ?city { wd:Q90 wd:Q456 wd:Q84 wd:Q64 wd:Q220 wd:Q2807 } ?city wdt:P17 ?s . BIND(rdfs:label AS ?p) ?s ?p ?o . FILTER(LANG(?o) IN ("en","fr")) } LIMIT 20000

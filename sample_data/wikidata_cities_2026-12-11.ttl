@@ -1,0 +1,873 @@
+@prefix p: <http://www.wikidata.org/prop/> .
+@prefix pq: <http://www.wikidata.org/prop/qualifier/> .
+@prefix ps: <http://www.wikidata.org/prop/statement/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix wikibase: <http://wikiba.se/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wd:Q220 rdfs:label "Rome"@en,
+        "Rome"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q220-0402C918-EA96-4396-8277-5E365EB72926>,
+        <http://www.wikidata.org/entity/statement/Q220-07734B28-8258-4B92-912B-8C2F94D3EAFB>,
+        <http://www.wikidata.org/entity/statement/Q220-11800DB9-0E43-4E42-8AEE-BE15DFDA4BD6>,
+        <http://www.wikidata.org/entity/statement/Q220-1ED68836-F144-4B68-9CD9-45D43E3AD168>,
+        <http://www.wikidata.org/entity/statement/Q220-255ae3e3-484d-ac3b-b386-070d5347c644>,
+        <http://www.wikidata.org/entity/statement/Q220-2A125B68-D55B-4A9A-BA37-0B14380B3A13>,
+        <http://www.wikidata.org/entity/statement/Q220-34F4F2C3-153D-4AC4-8C76-EFA456F420B2>,
+        <http://www.wikidata.org/entity/statement/Q220-36C3A0CB-4791-4893-ABCD-F6EAF54DCFC8>,
+        <http://www.wikidata.org/entity/statement/Q220-37851410-F345-4F6F-A555-770D231BF6AB>,
+        <http://www.wikidata.org/entity/statement/Q220-42bb605d-d143-449d-8a0d-ce8311352424>,
+        <http://www.wikidata.org/entity/statement/Q220-56B9A5A4-BF68-435E-927B-BC643B6AFACB>,
+        <http://www.wikidata.org/entity/statement/Q220-6BA9E1D1-DB1F-490F-9863-3B2F432EFF38>,
+        <http://www.wikidata.org/entity/statement/Q220-6D377FF9-D300-47E3-9017-F54E5B3EA262>,
+        <http://www.wikidata.org/entity/statement/Q220-73b9b795-43d8-9bd9-2d19-7a8f5035fa8d>,
+        <http://www.wikidata.org/entity/statement/Q220-92CB5128-3B92-4281-A9BA-CBB22A10A332>,
+        <http://www.wikidata.org/entity/statement/Q220-A2E93BDC-58E1-4F4F-BCDD-BC745EE91C7F>,
+        <http://www.wikidata.org/entity/statement/Q220-ACE724A6-6D10-4A59-81AA-4FBB56685E7B>,
+        <http://www.wikidata.org/entity/statement/Q220-C2127562-4805-4B5F-BB20-493974F52C73>,
+        <http://www.wikidata.org/entity/statement/Q220-C3ABE8CB-E1BF-4405-9F81-2A76FF1892A2>,
+        <http://www.wikidata.org/entity/statement/Q220-D9F32913-A005-43C6-9636-358B8BB50A4A>,
+        <http://www.wikidata.org/entity/statement/Q220-F83EB944-21A3-46DE-AD15-318B2A86C9F2> ;
+    wdt:P1082 2743851.0 ;
+    wdt:P131 wd:Q18288160 ;
+    wdt:P17 wd:Q38 ;
+    wdt:P856 <https://www.comune.roma.it/> .
+
+wd:Q2807 rdfs:label "Madrid"@en,
+        "Madrid"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q2807-012F6B55-658A-4A8F-A829-79A0CE01102A>,
+        <http://www.wikidata.org/entity/statement/Q2807-039EC265-C65F-4E91-8D5E-B98ADD6A45AC>,
+        <http://www.wikidata.org/entity/statement/Q2807-07612BED-464E-4B1D-A674-53B4CD146861>,
+        <http://www.wikidata.org/entity/statement/Q2807-093a0136-4517-324b-e92d-9373e0bb2046>,
+        <http://www.wikidata.org/entity/statement/Q2807-17346465-4cac-ab2f-9035-e1b21cdcd27c>,
+        <http://www.wikidata.org/entity/statement/Q2807-19051ec0-4c98-fe1f-a524-a2443dbb7ab4>,
+        <http://www.wikidata.org/entity/statement/Q2807-2460ADB0-B68B-49C5-8FEB-B5F7B5CA59E7>,
+        <http://www.wikidata.org/entity/statement/Q2807-25D7CA85-1298-4014-8CC8-C0B61184AB28>,
+        <http://www.wikidata.org/entity/statement/Q2807-287B796C-796E-49B7-AD25-33E3D4D9B08D>,
+        <http://www.wikidata.org/entity/statement/Q2807-2A0C2738-CD1E-4795-B85E-F1FC9F5FA6D6>,
+        <http://www.wikidata.org/entity/statement/Q2807-3233b16d-43d6-fecd-47ac-f015c8ffa924>,
+        <http://www.wikidata.org/entity/statement/Q2807-376f9073-4f51-2165-503c-05e8ed6f6ad2>,
+        <http://www.wikidata.org/entity/statement/Q2807-38994813-DD7E-402D-9A53-AED29EA2E333>,
+        <http://www.wikidata.org/entity/statement/Q2807-4016AB0C-7138-483B-A3D8-915BDD25137E>,
+        <http://www.wikidata.org/entity/statement/Q2807-4af68f68-4eee-5288-78b6-5c76c2a999a2>,
+        <http://www.wikidata.org/entity/statement/Q2807-4c8f0f63-4ba7-d006-6251-db94f5c93a16>,
+        <http://www.wikidata.org/entity/statement/Q2807-4f0afa5b-4301-65f9-daa0-264aa1c3b8b0>,
+        <http://www.wikidata.org/entity/statement/Q2807-5BDC404A-5A7C-4125-B6CE-A81DC45713EB>,
+        <http://www.wikidata.org/entity/statement/Q2807-5BE2E795-CCBF-46DD-B349-F0C5F8C61456>,
+        <http://www.wikidata.org/entity/statement/Q2807-7255D536-947C-40B5-BB28-C2D64F627E3E>,
+        <http://www.wikidata.org/entity/statement/Q2807-8965000a-47c9-4de5-068b-fa8d7f4052bc>,
+        <http://www.wikidata.org/entity/statement/Q2807-8D12F7EE-960E-4F56-84BE-393808F34609>,
+        <http://www.wikidata.org/entity/statement/Q2807-8EBB9D12-FD22-4D47-A217-C3F14DDEF084>,
+        <http://www.wikidata.org/entity/statement/Q2807-90a4ebf2-4d9f-6427-29b5-9727060fadc1>,
+        <http://www.wikidata.org/entity/statement/Q2807-96443339-4cf4-0ff9-530c-41b5fe16cf37>,
+        <http://www.wikidata.org/entity/statement/Q2807-96eb4032-4a21-c092-c229-c601f7ce6ed1>,
+        <http://www.wikidata.org/entity/statement/Q2807-99198a4c-4156-9965-6d82-eb7089dafddd>,
+        <http://www.wikidata.org/entity/statement/Q2807-A0D75BE2-F035-4E09-903E-EDDD78DFB84C>,
+        <http://www.wikidata.org/entity/statement/Q2807-A7D0E4CD-D999-4812-9FCF-596DB600BB17>,
+        <http://www.wikidata.org/entity/statement/Q2807-AFE95862-D59C-4219-939F-EB4F397756F3>,
+        <http://www.wikidata.org/entity/statement/Q2807-B7E64104-7565-44D1-B2F5-3939475EE2E8>,
+        <http://www.wikidata.org/entity/statement/Q2807-BC0759D0-65FD-433F-B913-F53EA3C55613>,
+        <http://www.wikidata.org/entity/statement/Q2807-CC15FCDA-AA93-4137-B524-503B4D62FE86>,
+        <http://www.wikidata.org/entity/statement/Q2807-CFAC083B-D076-4802-86EC-0B414E70BB9E>,
+        <http://www.wikidata.org/entity/statement/Q2807-EDCE181C-5C7C-4EA9-808E-4CB06D110C41>,
+        <http://www.wikidata.org/entity/statement/Q2807-a9d441be-4d51-12ef-eeae-3bbf728c7d37>,
+        <http://www.wikidata.org/entity/statement/Q2807-abb59f00-4576-60fc-c58e-b6ecc5b257f0>,
+        <http://www.wikidata.org/entity/statement/Q2807-afa5201a-4000-ce8b-43b6-215e85e6e295>,
+        <http://www.wikidata.org/entity/statement/Q2807-c1d6ded0-48c9-6b81-a307-34e6de09b945>,
+        <http://www.wikidata.org/entity/statement/Q2807-cdecdeaf-4ccf-96d1-cae0-d671648c8c7b>,
+        <http://www.wikidata.org/entity/statement/Q2807-f158df59-41ec-fab6-247c-709419f17cdb>,
+        <http://www.wikidata.org/entity/statement/Q2807-f83c66b9-43b8-eb38-e814-bc08c40e59d7> ;
+    wdt:P1082 3506730.0 ;
+    wdt:P131 wd:Q5756 ;
+    wdt:P17 wd:Q29 ;
+    wdt:P856 <https://www.madrid.es/> .
+
+wd:Q456 rdfs:label "Lyon"@en,
+        "Lyon"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q456-12638316-476d-a89e-0ba8-57750c6554ff>,
+        <http://www.wikidata.org/entity/statement/Q456-6240e1e4-4219-a635-81c7-7cf7e452c264>,
+        <http://www.wikidata.org/entity/statement/Q456-8C3E3A6F-4CD0-4199-99BB-0D73FC9AF607>,
+        <http://www.wikidata.org/entity/statement/Q456-9310a10b-4558-1c53-dda6-4e25df228a88>,
+        <http://www.wikidata.org/entity/statement/Q456-a3d96626-4bda-fa00-53b4-5283a8e1bcf2>,
+        <http://www.wikidata.org/entity/statement/Q456-b14031db-46c4-c1a9-d4ee-35c7c4a7fb7a>,
+        <http://www.wikidata.org/entity/statement/Q456-b826d043-4019-02e9-ace8-55c6f5f7d94f>,
+        <http://www.wikidata.org/entity/statement/Q456-cf0685fe-4cf4-d533-4c1e-edeef8a2719b>,
+        <http://www.wikidata.org/entity/statement/Q456-d919c32b-4f0a-6cf9-a7b2-d06c650e57e4> ;
+    wdt:P1082 519127.0 ;
+    wdt:P131 wd:Q16665897 ;
+    wdt:P17 wd:Q142 ;
+    wdt:P856 <https://www.lyon.fr/> .
+
+wd:Q64 rdfs:label "Berlin"@en,
+        "Berlin"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q64-00BB8DC8-37CE-4BA2-A237-82D28C8CEB0B>,
+        <http://www.wikidata.org/entity/statement/Q64-041B0DF6-438E-4470-A2CF-0C5AB5E380EE>,
+        <http://www.wikidata.org/entity/statement/Q64-0BB4ABC1-4A10-4DCF-A090-326FF9EB77FB>,
+        <http://www.wikidata.org/entity/statement/Q64-0C8BA938-68B7-43DF-A301-22CC996593A9>,
+        <http://www.wikidata.org/entity/statement/Q64-1220A6C8-D7CA-450C-9C46-2E4DD1256CEA>,
+        <http://www.wikidata.org/entity/statement/Q64-14e27b7c-4642-c9bd-54b3-ab2cbe3e371e>,
+        <http://www.wikidata.org/entity/statement/Q64-1A672569-7EC8-411D-B846-B04236E2D0FC>,
+        <http://www.wikidata.org/entity/statement/Q64-213E9939-7B4F-4754-8B2F-4F0BD18EC3F9>,
+        <http://www.wikidata.org/entity/statement/Q64-22AA6D52-C4FD-4E07-B0D3-4BAF41B97304>,
+        <http://www.wikidata.org/entity/statement/Q64-24CA5918-EE97-4B01-87C6-386AD004CA7C>,
+        <http://www.wikidata.org/entity/statement/Q64-251C3F8B-74CD-4F8C-A1B2-F65147A3A5DF>,
+        <http://www.wikidata.org/entity/statement/Q64-287E3D1D-E9BC-4412-B122-FB52A82C13FB>,
+        <http://www.wikidata.org/entity/statement/Q64-2B9166BB-D3B4-438A-A634-DDB4102894F1>,
+        <http://www.wikidata.org/entity/statement/Q64-2BCE7991-D6DB-4359-86E3-D3D974952A12>,
+        <http://www.wikidata.org/entity/statement/Q64-2aaa576a-401f-48bf-70a3-6821507b66f3>,
+        <http://www.wikidata.org/entity/statement/Q64-30A07931-66EE-4E8F-866E-95C2E7D4AAEF>,
+        <http://www.wikidata.org/entity/statement/Q64-31EB0E32-37D9-48F1-91FB-3A7BD02658A2>,
+        <http://www.wikidata.org/entity/statement/Q64-4037EE0D-C0DF-4253-A849-9B05DFBA7BF0>,
+        <http://www.wikidata.org/entity/statement/Q64-413CA3FA-BE71-4F0D-8661-9E80BB0389D3>,
+        <http://www.wikidata.org/entity/statement/Q64-41D748EB-0474-40B2-931B-41C4B0556C32>,
+        <http://www.wikidata.org/entity/statement/Q64-4FEBF524-A7F9-4FA3-A01D-F5F6A963DEB5>,
+        <http://www.wikidata.org/entity/statement/Q64-5889B6FE-F39C-47ED-9A57-07F689A64D94>,
+        <http://www.wikidata.org/entity/statement/Q64-5AFE709D-6DC3-4807-ADC4-538C8FFED6AA>,
+        <http://www.wikidata.org/entity/statement/Q64-5d170687-47bd-ead7-3d1b-d648e3da2a7e>,
+        <http://www.wikidata.org/entity/statement/Q64-61385D07-CE77-4B52-8166-4C3614343266>,
+        <http://www.wikidata.org/entity/statement/Q64-64815C14-311F-4D80-9270-AED2F728C6C0>,
+        <http://www.wikidata.org/entity/statement/Q64-73E3BEC6-0CA8-4F45-A49D-38E2CAFA2FAC>,
+        <http://www.wikidata.org/entity/statement/Q64-80EDE754-1B6B-4D69-8BC6-06787E497E86>,
+        <http://www.wikidata.org/entity/statement/Q64-85F4DF26-82E8-4FB6-A473-86F5EEC7B9BA>,
+        <http://www.wikidata.org/entity/statement/Q64-86FE96C1-B301-478D-8A65-92FF9CB7FA00>,
+        <http://www.wikidata.org/entity/statement/Q64-88F86AAF-FE04-4089-98C3-CE2E4706E9B8>,
+        <http://www.wikidata.org/entity/statement/Q64-966659E3-1FA7-4632-AABD-033A643C46DA>,
+        <http://www.wikidata.org/entity/statement/Q64-96B5B076-43C7-4B18-BD11-DE17E3FCAF5C>,
+        <http://www.wikidata.org/entity/statement/Q64-996129A3-33E9-4202-B6FD-8E307031C876>,
+        <http://www.wikidata.org/entity/statement/Q64-A1A8101F-DC98-41DD-99A5-53F268363AB7>,
+        <http://www.wikidata.org/entity/statement/Q64-A7752025-66DE-4EC2-9C82-BB5DEF978AA7>,
+        <http://www.wikidata.org/entity/statement/Q64-B483421F-3E53-4BE9-8337-26CBE3DE70E2>,
+        <http://www.wikidata.org/entity/statement/Q64-B5481ABC-F56E-42B5-BB5C-6D0F754B4F5E>,
+        <http://www.wikidata.org/entity/statement/Q64-B7CDBC6A-BD78-4CA8-8E68-72CE6A300101>,
+        <http://www.wikidata.org/entity/statement/Q64-BDFDDB11-A433-4A63-A4A9-8065CA007E09>,
+        <http://www.wikidata.org/entity/statement/Q64-C224E51E-6104-40C3-98D2-5B28423D1FF7>,
+        <http://www.wikidata.org/entity/statement/Q64-C5506726-07D8-4E52-8AB4-BB5FB9317501>,
+        <http://www.wikidata.org/entity/statement/Q64-CC64ECD6-3847-4186-B495-4E06B0F972D4>,
+        <http://www.wikidata.org/entity/statement/Q64-D3F1FB51-31DC-48A9-823E-27DABA0E0827>,
+        <http://www.wikidata.org/entity/statement/Q64-D9D04D32-42FE-4A4A-A1D4-DB8DDFD8C8E3>,
+        <http://www.wikidata.org/entity/statement/Q64-DB62FA47-A6B4-47A8-A464-1D3F7BAB3C47>,
+        <http://www.wikidata.org/entity/statement/Q64-E1C3708C-E85C-43DE-84AF-6A0D967D7CBA>,
+        <http://www.wikidata.org/entity/statement/Q64-E679F14C-8CCC-4D7E-9B63-AE96989E8D0C>,
+        <http://www.wikidata.org/entity/statement/Q64-E7108DED-A8D3-4803-BA63-0A4365C03647>,
+        <http://www.wikidata.org/entity/statement/Q64-F47DF91A-2EC5-4E23-821D-6267BE7F0F4B>,
+        <http://www.wikidata.org/entity/statement/Q64-F871EBFB-EDD7-4E59-9130-65AE54741C08>,
+        <http://www.wikidata.org/entity/statement/Q64-d789393f-445d-f810-b5ce-84543997a922> ;
+    wdt:P1082 3700577.0 ;
+    wdt:P131 wd:Q183 ;
+    wdt:P17 wd:Q183 ;
+    wdt:P856 <https://www.berlin.de/> .
+
+wd:Q84 rdfs:label "London"@en,
+        "Londres"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q84-1A30897E-6461-47F1-8BF5-EA8BF01031FF>,
+        <http://www.wikidata.org/entity/statement/Q84-208b2979-4ac4-fef7-f0be-e099efe74ef1>,
+        <http://www.wikidata.org/entity/statement/Q84-35952A9C-70D8-45CB-9E9A-D5CE634D6F15>,
+        <http://www.wikidata.org/entity/statement/Q84-38548BE8-C015-4F18-9FF1-3A791C9898C0>,
+        <http://www.wikidata.org/entity/statement/Q84-4487F3AD-C583-4B54-808A-EDA1519432E9>,
+        <http://www.wikidata.org/entity/statement/Q84-564C6F14-EA22-4E09-9DF8-BC525596A822>,
+        <http://www.wikidata.org/entity/statement/Q84-56738A9C-C7B5-4FD4-B6C3-B950D0EA11CC>,
+        <http://www.wikidata.org/entity/statement/Q84-56c7ca27-44cb-028c-8a23-5a4b572acf2e>,
+        <http://www.wikidata.org/entity/statement/Q84-68D310DF-AC25-4C6C-8217-68D4231F29F7>,
+        <http://www.wikidata.org/entity/statement/Q84-6D1BAF77-60FD-4C03-AED9-3DFED54D3106>,
+        <http://www.wikidata.org/entity/statement/Q84-6DF2EC0D-25E9-4189-BF4F-19B0ED992F93>,
+        <http://www.wikidata.org/entity/statement/Q84-780D0276-7023-4B56-8C67-2E97FBAD812F>,
+        <http://www.wikidata.org/entity/statement/Q84-A06ED322-08B8-47B6-8E7F-6FEBFB9C946F>,
+        <http://www.wikidata.org/entity/statement/Q84-A71C1198-A43D-45CB-B8C3-5D8FDD3EBC5F>,
+        <http://www.wikidata.org/entity/statement/Q84-AC494446-C397-4FAE-8DF5-CAD26C48C4C9>,
+        <http://www.wikidata.org/entity/statement/Q84-BB83F703-9C5D-4B3F-951E-1DA391058857>,
+        <http://www.wikidata.org/entity/statement/Q84-BC273E9C-CF79-419B-BCB7-4C00E9373F9E>,
+        <http://www.wikidata.org/entity/statement/Q84-BDB387BF-9751-4EE3-87FD-AF1BB0872AC2>,
+        <http://www.wikidata.org/entity/statement/Q84-BEAF0394-88D2-4E2E-9277-9B56550A5623>,
+        <http://www.wikidata.org/entity/statement/Q84-CB103B96-317F-4CE0-9685-94595AD6251B>,
+        <http://www.wikidata.org/entity/statement/Q84-D01F3E72-E0D9-4113-A230-8DBC528773BD>,
+        <http://www.wikidata.org/entity/statement/Q84-E503C940-090A-48EB-B641-D10B86E351B8>,
+        <http://www.wikidata.org/entity/statement/Q84-F193077B-79BB-423A-9CE0-790D835AF1FE>,
+        <http://www.wikidata.org/entity/statement/Q84-FC365E7F-1B2C-428B-9E14-05E5E45388D1>,
+        <http://www.wikidata.org/entity/statement/Q84-FF680F24-2916-4AD6-94B1-D5BA964594C0> ;
+    wdt:P1082 8799728.0 ;
+    wdt:P131 wd:Q23306 ;
+    wdt:P17 wd:Q145 ;
+    wdt:P856 <https://www.london.gov.uk/> .
+
+wd:Q90 rdfs:label "Paris"@en,
+        "Paris"@fr ;
+    p:P1082 <http://www.wikidata.org/entity/statement/Q90-0b506c37-4180-e83f-8b0f-ad211db4f46d>,
+        <http://www.wikidata.org/entity/statement/Q90-0bbbac73-432b-cd25-5dfe-593aa105846a>,
+        <http://www.wikidata.org/entity/statement/Q90-349592d8-44ea-8367-fbed-c4f5bb03c2c9>,
+        <http://www.wikidata.org/entity/statement/Q90-473aacd6-4893-c016-51d2-3dd9c5704976>,
+        <http://www.wikidata.org/entity/statement/Q90-480e5f03-48fa-35fe-ffb9-4e2f4ddc8376>,
+        <http://www.wikidata.org/entity/statement/Q90-58ece813-407b-9c56-9915-b44fa71b0b57>,
+        <http://www.wikidata.org/entity/statement/Q90-5bce1243-4755-2f5a-7b04-4afb59c54db8>,
+        <http://www.wikidata.org/entity/statement/Q90-9EE2BE90-D1F4-4341-8876-DB6BAEE71B15>,
+        <http://www.wikidata.org/entity/statement/Q90-dc0882bd-4978-0aee-0dd3-45c80e7886a7>,
+        <http://www.wikidata.org/entity/statement/Q90-ec3701d0-47c6-da00-6cc0-7f42437574ba> ;
+    wdt:P1082 2103778.0 ;
+    wdt:P131 wd:Q16665915 ;
+    wdt:P17 wd:Q142 ;
+    wdt:P856 <https://www.paris.fr/> .
+
+wd:Q145 rdfs:label "United Kingdom"@en,
+        "Royaume-Uni"@fr .
+
+wd:Q16665897 rdfs:label "Metropolis of Lyon"@en,
+        "Métropole de Lyon"@fr ;
+    wdt:P131 wd:Q18338206 .
+
+wd:Q18338206 rdfs:label "Auvergne-Rhône-Alpes"@en,
+        "Auvergne-Rhône-Alpes"@fr ;
+    wdt:P131 wd:Q212429 .
+
+wd:Q212429 rdfs:label "metropolitan France"@en,
+        "France métropolitaine"@fr ;
+    wdt:P131 wd:Q142 .
+
+wd:Q29 rdfs:label "Spain"@en,
+        "Espagne"@fr .
+
+wd:Q38 rdfs:label "Italy"@en,
+        "Italie"@fr .
+
+<http://www.wikidata.org/entity/statement/Q220-0402C918-EA96-4396-8277-5E365EB72926> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1861-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 194500.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-07734B28-8258-4B92-912B-8C2F94D3EAFB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1951-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1651754.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-11800DB9-0E43-4E42-8AEE-BE15DFDA4BD6> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1971-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2781993.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-1ED68836-F144-4B68-9CD9-45D43E3AD168> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1871-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 212432.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-255ae3e3-484d-ac3b-b386-070d5347c644> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2015-08-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2864348.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-2A125B68-D55B-4A9A-BA37-0B14380B3A13> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1991-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2775250.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-34F4F2C3-153D-4AC4-8C76-EFA456F420B2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2872800.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-36C3A0CB-4791-4893-ABCD-F6EAF54DCFC8> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2011-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2617175.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-37851410-F345-4F6F-A555-770D231BF6AB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1881-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 273952.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-42bb605d-d143-449d-8a0d-ce8311352424> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2023-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2748109.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-56B9A5A4-BF68-435E-927B-BC643B6AFACB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1921-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 660235.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-6BA9E1D1-DB1F-490F-9863-3B2F432EFF38> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2026-07-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2743851.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-6D377FF9-D300-47E3-9017-F54E5B3EA262> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1936-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1150589.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-73b9b795-43d8-9bd9-2d19-7a8f5035fa8d> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2014-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2870493.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-92CB5128-3B92-4281-A9BA-CBB22A10A332> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1931-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 930926.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-A2E93BDC-58E1-4F4F-BCDD-BC745EE91C7F> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1911-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 518917.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-ACE724A6-6D10-4A59-81AA-4FBB56685E7B> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2001-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2663182.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-C2127562-4805-4B5F-BB20-493974F52C73> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2873494.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-C3ABE8CB-E1BF-4405-9F81-2A76FF1892A2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1961-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2188160.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-D9F32913-A005-43C6-9636-358B8BB50A4A> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1901-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 422411.0 .
+
+<http://www.wikidata.org/entity/statement/Q220-F83EB944-21A3-46DE-AD15-318B2A86C9F2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1981-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2840259.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-012F6B55-658A-4A8F-A829-79A0CE01102A> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2012-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3233527.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-039EC265-C65F-4E91-8D5E-B98ADD6A45AC> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2009-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3255944.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-07612BED-464E-4B1D-A674-53B4CD146861> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2024-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3416771.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-093a0136-4517-324b-e92d-9373e0bb2046> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1975-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3228057.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-17346465-4cac-ab2f-9035-e1b21cdcd27c> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2014-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3165235.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-19051ec0-4c98-fe1f-a524-a2443dbb7ab4> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1900-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 575675.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-2460ADB0-B68B-49C5-8FEB-B5F7B5CA59E7> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2025-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3506730.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-25D7CA85-1298-4014-8CC8-C0B61184AB28> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2019-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3266126.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-287B796C-796E-49B7-AD25-33E3D4D9B08D> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2011-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3265038.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-2A0C2738-CD1E-4795-B85E-F1FC9F5FA6D6> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2021-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3305408.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-3233b16d-43d6-fecd-47ac-f015c8ffa924> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1960-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2177123.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-376f9073-4f51-2165-503c-05e8ed6f6ad2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1981-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3158818.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-38994813-DD7E-402D-9A53-AED29EA2E333> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2007-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3132463.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-4016AB0C-7138-483B-A3D8-915BDD25137E> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2008-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3213271.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-4af68f68-4eee-5288-78b6-5c76c2a999a2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1950-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1553338.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-4c8f0f63-4ba7-d006-6251-db94f5c93a16> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1991-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3010492.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-4f0afa5b-4301-65f9-daa0-264aa1c3b8b0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1998-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2881506.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-5BDC404A-5A7C-4125-B6CE-A81DC45713EB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2020-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3334730.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-5BE2E795-CCBF-46DD-B349-F0C5F8C61456> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2010-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3273049.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-7255D536-947C-40B5-BB28-C2D64F627E3E> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3182981.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-8965000a-47c9-4de5-068b-fa8d7f4052bc> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1986-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3058812.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-8D12F7EE-960E-4F56-84BE-393808F34609> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2006-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3128600.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-8EBB9D12-FD22-4D47-A217-C3F14DDEF084> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2013-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3207247.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-90a4ebf2-4d9f-6427-29b5-9727060fadc1> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1940-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1322835.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-96443339-4cf4-0ff9-530c-41b5fe16cf37> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1996-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2866850.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-96eb4032-4a21-c092-c229-c601f7ce6ed1> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2000-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2882860.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-99198a4c-4156-9965-6d82-eb7089dafddd> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1920-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 823711.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-A0D75BE2-F035-4E09-903E-EDDD78DFB84C> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2005-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3155359.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-A7D0E4CD-D999-4812-9FCF-596DB600BB17> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2016-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3165541.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-AFE95862-D59C-4219-939F-EB4F397756F3> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2023-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3332035.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-B7E64104-7565-44D1-B2F5-3939475EE2E8> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3223334.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-BC0759D0-65FD-433F-B913-F53EA3C55613> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2001-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2957058.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-CC15FCDA-AA93-4137-B524-503B4D62FE86> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2002-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3016788.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-CFAC083B-D076-4802-86EC-0B414E70BB9E> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2004-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3099834.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-EDCE181C-5C7C-4EA9-808E-4CB06D110C41> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2015-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3141991.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-a9d441be-4d51-12ef-eeae-3bbf728c7d37> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1965-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2793510.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-abb59f00-4576-60fc-c58e-b6ecc5b257f0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1999-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2879052.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-afa5201a-4000-ce8b-43b6-215e85e6e295> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1970-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3120941.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-c1d6ded0-48c9-6b81-a307-34e6de09b945> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1930-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1041767.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-cdecdeaf-4ccf-96d1-cae0-d671648c8c7b> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1910-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 614322.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-f158df59-41ec-fab6-247c-709419f17cdb> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1897-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 542739.0 .
+
+<http://www.wikidata.org/entity/statement/Q2807-f83c66b9-43b8-eb38-e814-bc08c40e59d7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2022-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3280782.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-12638316-476d-a89e-0ba8-57750c6554ff> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 516092.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-6240e1e4-4219-a635-81c7-7cf7e452c264> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2020-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 522228.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-8C3E3A6F-4CD0-4199-99BB-0D73FC9AF607> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2023-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 519127.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-9310a10b-4558-1c53-dda6-4e25df228a88> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2021-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 522250.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-a3d96626-4bda-fa00-53b4-5283a8e1bcf2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 518635.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-b14031db-46c4-c1a9-d4ee-35c7c4a7fb7a> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2022-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 520774.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-b826d043-4019-02e9-ace8-55c6f5f7d94f> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2013-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 500716.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-cf0685fe-4cf4-d533-4c1e-edeef8a2719b> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2014-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 506615.0 .
+
+<http://www.wikidata.org/entity/statement/Q456-d919c32b-4f0a-6cf9-a7b2-d06c650e57e4> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2019-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 522969.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-00BB8DC8-37CE-4BA2-A237-82D28C8CEB0B> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2000-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3382169.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-041B0DF6-438E-4470-A2CF-0C5AB5E380EE> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1960-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3274016.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-0BB4ABC1-4A10-4DCF-A090-326FF9EB77FB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2024-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3685265.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-0C8BA938-68B7-43DF-A301-22CC996593A9> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1825-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 219968.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-1220A6C8-D7CA-450C-9C46-2E4DD1256CEA> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1920-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3879409.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-14e27b7c-4642-c9bd-54b3-ab2cbe3e371e> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3644826.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-1A672569-7EC8-411D-B846-B04236E2D0FC> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1990-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3433695.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-213E9939-7B4F-4754-8B2F-4F0BD18EC3F9> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2008-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3431675.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-22AA6D52-C4FD-4E07-B0D3-4BAF41B97304> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2012-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3375222.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-24CA5918-EE97-4B01-87C6-386AD004CA7C> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1940-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 4330810.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-251C3F8B-74CD-4F8C-A1B2-F65147A3A5DF> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1900-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1888848.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-287E3D1D-E9BC-4412-B122-FB52A82C13FB> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1930-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 4332834.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-2B9166BB-D3B4-438A-A634-DDB4102894F1> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2004-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3387828.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-2BCE7991-D6DB-4359-86E3-D3D974952A12> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1852-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 401972.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-2aaa576a-401f-48bf-70a3-6821507b66f3> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2021-09-30T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3664088.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-30A07931-66EE-4E8F-866E-95C2E7D4AAEF> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2007-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3416255.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-31EB0E32-37D9-48F1-91FB-3A7BD02658A2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1910-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2071257.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-4037EE0D-C0DF-4253-A849-9B05DFBA7BF0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1970-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3208719.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-413CA3FA-BE71-4F0D-8661-9E80BB0389D3> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2002-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3392425.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-41D748EB-0474-40B2-931B-41C4B0556C32> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2009-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3442675.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-4FEBF524-A7F9-4FA3-A01D-F5F6A963DEB5> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2005-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3395189.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-5889B6FE-F39C-47ED-9A57-07F689A64D94> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2011-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3326002.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-5AFE709D-6DC3-4807-ADC4-538C8FFED6AA> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2013-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3421829.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-5d170687-47bd-ead7-3d1b-d648e3da2a7e> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2022-09-30T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3677472.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-61385D07-CE77-4B52-8166-4C3614343266> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1800-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 172132.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-64815C14-311F-4D80-9270-AED2F728C6C0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1998-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3398822.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-73E3BEC6-0CA8-4F45-A49D-38E2CAFA2FAC> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1993-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3475392.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-80EDE754-1B6B-4D69-8BC6-06787E497E86> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2016-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3574830.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-85F4DF26-82E8-4FB6-A473-86F5EEC7B9BA> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3613495.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-86FE96C1-B301-478D-8A65-92FF9CB7FA00> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1996-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3458763.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-88F86AAF-FE04-4089-98C3-CE2E4706E9B8> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2023-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3782202.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-966659E3-1FA7-4632-AABD-033A643C46DA> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1801-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 172988.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-96B5B076-43C7-4B18-BD11-DE17E3FCAF5C> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2001-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3388434.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-996129A3-33E9-4202-B6FD-8E307031C876> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2014-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3469849.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-A1A8101F-DC98-41DD-99A5-53F268363AB7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2019-09-30T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3644826.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-A7752025-66DE-4EC2-9C82-BB5DEF978AA7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1994-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3472009.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-B483421F-3E53-4BE9-8337-26CBE3DE70E2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1995-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3471418.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-B5481ABC-F56E-42B5-BB5C-6D0F754B4F5E> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2022-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3755251.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-B7CDBC6A-BD78-4CA8-8E68-72CE6A300101> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2015-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3490105.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-BDFDDB11-A433-4A63-A4A9-8065CA007E09> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2003-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3388477.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-C224E51E-6104-40C3-98D2-5B28423D1FF7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1950-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3336026.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-C5506726-07D8-4E52-8AB4-BB5FB9317501> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2025-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3700577.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-CC64ECD6-3847-4186-B495-4E06B0F972D4> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1980-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3048759.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-D3F1FB51-31DC-48A9-823E-27DABA0E0827> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1997-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3425759.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-D9D04D32-42FE-4A4A-A1D4-DB8DDFD8C8E3> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-11-30T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3611222.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-DB62FA47-A6B4-47A8-A464-1D3F7BAB3C47> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1992-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3465748.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-E1C3708C-E85C-43DE-84AF-6A0D967D7CBA> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1999-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3386667.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-E679F14C-8CCC-4D7E-9B63-AE96989E8D0C> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2006-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3404037.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-E7108DED-A8D3-4803-BA63-0A4365C03647> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2021-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3677472.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-F47DF91A-2EC5-4E23-821D-6267BE7F0F4B> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1991-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3446031.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-F871EBFB-EDD7-4E59-9130-65AE54741C08> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2010-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3460725.0 .
+
+<http://www.wikidata.org/entity/statement/Q64-d789393f-445d-f810-b5ce-84543997a922> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2025-12-31T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3913644.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-1A30897E-6461-47F1-8BF5-EA8BF01031FF> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1941-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7987936.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-208b2979-4ac4-fef7-f0be-e099efe74ef1> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2021-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8799728.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-35952A9C-70D8-45CB-9E9A-D5CE634D6F15> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1801-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1011157.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-38548BE8-C015-4F18-9FF1-3A791C9898C0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2001-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7172036.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-4487F3AD-C583-4B54-808A-EDA1519432E9> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1961-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7781342.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-564C6F14-EA22-4E09-9DF8-BC525596A822> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1891-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 5565856.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-56738A9C-C7B5-4FD4-B6C3-B950D0EA11CC> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1881-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 4709960.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-56c7ca27-44cb-028c-8a23-5a4b572acf2e> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8908081.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-68D310DF-AC25-4C6C-8217-68D4231F29F7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1981-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 6608513.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-6D1BAF77-60FD-4C03-AED9-3DFED54D3106> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1841-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1917013.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-6DF2EC0D-25E9-4189-BF4F-19B0ED992F93> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2013-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8416535.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-780D0276-7023-4B56-8C67-2E97FBAD812F> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1971-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7449184.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-A06ED322-08B8-47B6-8E7F-6FEBFB9C946F> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1871-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3902178.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-A71C1198-A43D-45CB-B8C3-5D8FDD3EBC5F> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1931-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8098942.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-AC494446-C397-4FAE-8DF5-CAD26C48C4C9> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1901-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 6226494.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-BB83F703-9C5D-4B3F-951E-1DA391058857> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1851-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2286609.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-BC273E9C-CF79-419B-BCB7-4C00E9373F9E> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1831-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1729949.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-BDB387BF-9751-4EE3-87FD-AF1BB0872AC2> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2016-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8787892.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-BEAF0394-88D2-4E2E-9277-9B56550A5623> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1811-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1197673.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-CB103B96-317F-4CE0-9685-94595AD6251B> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1991-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 6887280.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-D01F3E72-E0D9-4113-A230-8DBC528773BD> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1921-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7553526.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-E503C940-090A-48EB-B641-D10B86E351B8> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1821-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 1450122.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-F193077B-79BB-423A-9CE0-790D835AF1FE> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1911-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 7157875.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-FC365E7F-1B2C-428B-9E14-05E5E45388D1> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1861-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 3094391.0 .
+
+<http://www.wikidata.org/entity/statement/Q84-FF680F24-2916-4AD6-94B1-D5BA964594C0> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1951-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 8164416.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-0b506c37-4180-e83f-8b0f-ad211db4f46d> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2018-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2175601.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-0bbbac73-432b-cd25-5dfe-593aa105846a> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2008-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2211297.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-349592d8-44ea-8367-fbed-c4f5bb03c2c9> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1999-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2125246.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-473aacd6-4893-c016-51d2-3dd9c5704976> wikibase:rank wikibase:PreferredRank ;
+    pq:P585 "2023-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2103778.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-480e5f03-48fa-35fe-ffb9-4e2f4ddc8376> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2022-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2113705.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-58ece813-407b-9c56-9915-b44fa71b0b57> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "1990-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2152423.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-5bce1243-4755-2f5a-7b04-4afb59c54db8> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2014-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2243739.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-9EE2BE90-D1F4-4341-8876-DB6BAEE71B15> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2017-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2187526.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-dc0882bd-4978-0aee-0dd3-45c80e7886a7> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2019-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2165423.0 .
+
+<http://www.wikidata.org/entity/statement/Q90-ec3701d0-47c6-da00-6cc0-7f42437574ba> wikibase:rank wikibase:NormalRank ;
+    pq:P585 "2020-01-01T00:00:00+00:00"^^xsd:dateTime ;
+    ps:P1082 2145906.0 .
+
+wd:Q183 rdfs:label "Germany"@en,
+        "Allemagne"@fr .
+
+wd:Q142 rdfs:label "France"@en,
+        "France"@fr .
+
